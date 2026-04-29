@@ -1,0 +1,12 @@
+package com.example.crm.util.enums;
+
+public enum NotificationType {
+    APPOINTMENT_CREATED,
+    APPOINTMENT_REMINDER,
+    APPOINTMENT_UPDATED,
+    APPOINTMENT_CANCELLED,
+    APPOINTMENT_ASSIGNED,
+    PAYMENT_RECEIVED,
+    EMPLOYEE_ASSIGNED,
+    GENERAL
+}
